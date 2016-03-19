@@ -38,5 +38,6 @@ To change back to read-only you can use this line.
     sudo mount / -o remount,ro
 
 When you want to switch to read-only you need to reboot but switching to read-write does not require a reboot.
+You can set the lines to switch between read-only and read-write as aliases for convenience.
 
     
