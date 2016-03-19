@@ -26,7 +26,7 @@ Now we need to move some files around for our temporary file system.
 
 Now we need once again edit /etc/fstab
 
-    uniofs-fuse#/tmp=rw:/ro/var=ro /var fuse cow,allow_other,nonempty
+    unionfs-fuse#/tmp=rw:/ro/var=ro /var fuse cow,allow_other,nonempty
     unionfs-fuse#/tmp=rw:/ro/home=ro /home fuse cow,allow_other
 
 You can change between read-only and read-write by executing this line.
